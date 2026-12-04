@@ -1,0 +1,508 @@
+{
+  "communities": {
+    "0": [
+      "cv2",
+      "numpy",
+      "scipy",
+      "scripts_details_overlay",
+      "scripts_details_overlay_band_basics",
+      "scripts_details_overlay_dist_to_segment",
+      "scripts_details_overlay_rationale_1",
+      "scripts_extend_waste",
+      "scripts_extend_waste_noise1",
+      "scripts_extend_waste_noise2",
+      "scripts_extend_waste_rationale_1",
+      "scripts_extend_waste_rationale_22",
+      "scripts_extend_waste_rationale_87",
+      "scripts_extend_waste_ridge",
+      "scripts_nations",
+      "scripts_nations_rationale_1",
+      "scripts_prepare_masks",
+      "scripts_prepare_masks_rationale_1",
+      "scripts_render_painted",
+      "scripts_render_painted_blur",
+      "scripts_render_painted_c",
+      "scripts_render_painted_dome",
+      "scripts_render_painted_fbm",
+      "scripts_render_painted_hillshade",
+      "scripts_render_painted_make_peak",
+      "scripts_render_painted_rationale_1",
+      "scripts_render_painted_rationale_110",
+      "scripts_render_painted_rationale_125",
+      "scripts_render_painted_rationale_233",
+      "scripts_render_painted_sample_points",
+      "scripts_render_painted_smoothstep",
+      "scripts_render_painted_stamp",
+      "scripts_render_painted_streaks",
+      "scripts_render_painted_up",
+      "scripts_render_painted_vnoise",
+      "scripts_route_via",
+      "scripts_route_via_cost_for",
+      "scripts_route_via_grids",
+      "scripts_route_via_grids_pool",
+      "scripts_route_via_main",
+      "scripts_route_via_pull",
+      "scripts_route_via_pull_line_cost",
+      "scripts_route_via_rationale_1",
+      "scripts_route_via_rationale_51",
+      "scripts_route_via_rationale_72",
+      "scripts_route_via_route",
+      "skimage_graph",
+      "skimage_morphology",
+      "skimage_segmentation"
+    ],
+    "1": [
+      "csv",
+      "json",
+      "pathlib",
+      "re",
+      "scripts_build_page",
+      "scripts_build_page_rationale_1",
+      "scripts_data_tools_add_chars_batch3",
+      "scripts_data_tools_add_chars_batch3_ch",
+      "scripts_data_tools_add_chars_batch3_rationale_1",
+      "scripts_data_tools_add_datum",
+      "scripts_data_tools_add_datum_rationale_1",
+      "scripts_data_tools_add_datum_stop",
+      "scripts_data_tools_add_places_batch2",
+      "scripts_data_tools_add_places_batch2_add",
+      "scripts_data_tools_add_places_batch2_rationale_1",
+      "scripts_data_tools_add_places_batch2_setp",
+      "scripts_data_tools_add_resor_batch2",
+      "scripts_data_tools_add_resor_batch2_rationale_1",
+      "scripts_data_tools_add_resor_batch2_s",
+      "scripts_data_tools_add_resor_batch3",
+      "scripts_data_tools_add_resor_batch3_rationale_1",
+      "scripts_data_tools_add_resor_batch3_s",
+      "scripts_data_tools_add_waste_places",
+      "scripts_data_tools_add_waste_places_add",
+      "scripts_data_tools_add_waste_places_rationale_1",
+      "scripts_data_tools_add_waste_places_setp",
+      "scripts_data_tools_granskning_1_platser_slag",
+      "scripts_data_tools_granskning_1_platser_slag_rationale_1",
+      "scripts_data_tools_granskning_1_platser_slag_rep",
+      "scripts_data_tools_granskning_2_karaktarer",
+      "scripts_data_tools_granskning_2_karaktarer_add",
+      "scripts_data_tools_granskning_2_karaktarer_bas",
+      "scripts_data_tools_granskning_2_karaktarer_ev",
+      "scripts_data_tools_granskning_2_karaktarer_rationale_1",
+      "scripts_data_tools_granskning_2_karaktarer_rel",
+      "scripts_data_tools_granskning_2_karaktarer_swap",
+      "scripts_data_tools_granskning_3_resor",
+      "scripts_data_tools_granskning_3_resor_ed",
+      "scripts_data_tools_granskning_3_resor_find",
+      "scripts_data_tools_granskning_3_resor_ins",
+      "scripts_data_tools_granskning_3_resor_rationale_1",
+      "scripts_data_tools_granskning_3_resor_rationale_16",
+      "scripts_data_tools_granskning_3_resor_rm",
+      "scripts_data_tools_granskning_3_resor_st",
+      "scripts_make_battle_page",
+      "scripts_make_battle_page_cut",
+      "scripts_make_battle_page_rationale_1"
+    ],
+    "2": [
+      "github_workflows_pages",
+      "github_workflows_pages_build_runs_on",
+      "github_workflows_pages_build_steps",
+      "github_workflows_pages_concurrency",
+      "github_workflows_pages_concurrency_cancel_in_progress",
+      "github_workflows_pages_concurrency_group",
+      "github_workflows_pages_deploy_environment",
+      "github_workflows_pages_deploy_needs",
+      "github_workflows_pages_deploy_runs_on",
+      "github_workflows_pages_deploy_steps",
+      "github_workflows_pages_environment_name",
+      "github_workflows_pages_environment_url",
+      "github_workflows_pages_jobs",
+      "github_workflows_pages_jobs_build",
+      "github_workflows_pages_jobs_deploy",
+      "github_workflows_pages_name",
+      "github_workflows_pages_on",
+      "github_workflows_pages_on_push",
+      "github_workflows_pages_on_workflow_dispatch",
+      "github_workflows_pages_permissions",
+      "github_workflows_pages_permissions_contents",
+      "github_workflows_pages_permissions_id_token",
+      "github_workflows_pages_permissions_pages",
+      "github_workflows_pages_push_branches",
+      "github_workflows_pages_push_paths",
+      "github_workflows_pages_steps_id",
+      "github_workflows_pages_steps_uses",
+      "github_workflows_pages_steps_with",
+      "github_workflows_pages_with_path"
+    ],
+    "3": [
+      "glob",
+      "importlib",
+      "math",
+      "os",
+      "pil",
+      "scripts_check_points",
+      "scripts_extend_details",
+      "scripts_extend_details_rationale_1",
+      "scripts_extend_details_text",
+      "scripts_make_overlay_tiles",
+      "scripts_make_overlay_tiles_rationale_1",
+      "scripts_make_tiles",
+      "scripts_make_tiles_from_chunks",
+      "scripts_make_tiles_from_chunks_rationale_1",
+      "scripts_make_tiles_rationale_1",
+      "scripts_original_east",
+      "scripts_original_east_rationale_1",
+      "scripts_water_test",
+      "scripts_water_test_rationale_1",
+      "sys",
+      "time"
+    ],
+    "4": [
+      "scripts_render_chunks",
+      "scripts_render_chunks_blur",
+      "scripts_render_chunks_c",
+      "scripts_render_chunks_h32",
+      "scripts_render_chunks_hillshade",
+      "scripts_render_chunks_make_peak",
+      "scripts_render_chunks_rationale_1",
+      "scripts_render_chunks_rationale_45",
+      "scripts_render_chunks_render_chunk",
+      "scripts_render_chunks_render_chunk_canopy",
+      "scripts_render_chunks_render_chunk_crop",
+      "scripts_render_chunks_render_chunk_edt_in",
+      "scripts_render_chunks_render_chunk_fbm",
+      "scripts_render_chunks_render_chunk_grid_points",
+      "scripts_render_chunks_render_chunk_streaks",
+      "scripts_render_chunks_render_chunk_up",
+      "scripts_render_chunks_render_chunk_vnoise",
+      "scripts_render_chunks_render_chunk_white",
+      "scripts_render_chunks_smoothstep",
+      "scripts_render_chunks_streak_std",
+      "scripts_render_chunks_u01"
+    ],
+    "5": [
+      "asyncio",
+      "base64",
+      "html",
+      "io",
+      "playwright_async_api",
+      "scripts_build_export",
+      "scripts_build_export_rationale_1",
+      "scripts_build_export_shots",
+      "scripts_record_video",
+      "scripts_record_video_rationale_1",
+      "scripts_record_video_rec",
+      "subprocess",
+      "tempfile"
+    ],
+    "6": [
+      "src_slag_caemlyn_paint",
+      "src_slag_caemlyn_paint_b",
+      "src_slag_caemlyn_paint_c",
+      "src_slag_caemlyn_paint_circlewall",
+      "src_slag_caemlyn_paint_cityblocks",
+      "src_slag_caemlyn_paint_hills",
+      "src_slag_caemlyn_paint_paintbattle",
+      "src_slag_caemlyn_paint_paintcampaign",
+      "src_slag_caemlyn_paint_tents"
+    ],
+    "7": [
+      "src_slag_malden_paint",
+      "src_slag_malden_paint_aqueduct",
+      "src_slag_malden_paint_b",
+      "src_slag_malden_paint_c",
+      "src_slag_malden_paint_camp",
+      "src_slag_malden_paint_hills",
+      "src_slag_malden_paint_paintbattle",
+      "src_slag_malden_paint_paintcampaign",
+      "src_slag_malden_paint_walledtown"
+    ],
+    "8": [
+      "collections",
+      "datetime",
+      "scripts_check_data",
+      "scripts_check_data_day",
+      "scripts_check_data_f",
+      "scripts_check_data_present",
+      "scripts_check_data_rationale_1",
+      "scripts_check_data_where"
+    ],
+    "9": [
+      "src_slag_cairhien_paint",
+      "src_slag_cairhien_paint_b",
+      "src_slag_cairhien_paint_c",
+      "src_slag_cairhien_paint_cityplan",
+      "src_slag_cairhien_paint_foregate",
+      "src_slag_cairhien_paint_hills",
+      "src_slag_cairhien_paint_paintbattle",
+      "src_slag_cairhien_paint_paintcampaign"
+    ],
+    "10": [
+      "src_slag_falme_paint",
+      "src_slag_falme_paint_b",
+      "src_slag_falme_paint_c",
+      "src_slag_falme_paint_hills",
+      "src_slag_falme_paint_paintbattle",
+      "src_slag_falme_paint_paintcampaign",
+      "src_slag_falme_paint_seaandland",
+      "src_slag_falme_paint_town"
+    ],
+    "11": [
+      "src_slag_shining_walls_paint",
+      "src_slag_shining_walls_paint_b",
+      "src_slag_shining_walls_paint_c",
+      "src_slag_shining_walls_paint_hills",
+      "src_slag_shining_walls_paint_paintbattle",
+      "src_slag_shining_walls_paint_paintcampaign",
+      "src_slag_shining_walls_paint_riverband",
+      "src_slag_shining_walls_paint_snow"
+    ],
+    "12": [
+      "src_slag_stone_of_tear_paint",
+      "src_slag_stone_of_tear_paint_b",
+      "src_slag_stone_of_tear_paint_c",
+      "src_slag_stone_of_tear_paint_cityblocks",
+      "src_slag_stone_of_tear_paint_paintbattle",
+      "src_slag_stone_of_tear_paint_paintcampaign",
+      "src_slag_stone_of_tear_paint_riverband",
+      "src_slag_stone_of_tear_paint_stoneblob"
+    ],
+    "13": [
+      "src_slag_tar_valon_paint",
+      "src_slag_tar_valon_paint_b",
+      "src_slag_tar_valon_paint_c",
+      "src_slag_tar_valon_paint_hills",
+      "src_slag_tar_valon_paint_night",
+      "src_slag_tar_valon_paint_paintbattle",
+      "src_slag_tar_valon_paint_paintcampaign",
+      "src_slag_tar_valon_paint_riverband"
+    ],
+    "14": [
+      "src_slag_cairhien_svg",
+      "src_slag_cairhien_svg_bolt",
+      "src_slag_cairhien_svg_buildbattlesvg",
+      "src_slag_cairhien_svg_buildcampaignsvg",
+      "src_slag_cairhien_svg_buildunits",
+      "src_slag_cairhien_svg_campfire",
+      "src_slag_cairhien_svg_groups"
+    ],
+    "15": [
+      "src_slag_dumais_wells_paint",
+      "src_slag_dumais_wells_paint_b",
+      "src_slag_dumais_wells_paint_c",
+      "src_slag_dumais_wells_paint_grass",
+      "src_slag_dumais_wells_paint_hills",
+      "src_slag_dumais_wells_paint_paintbattle",
+      "src_slag_dumais_wells_paint_paintcampaign"
+    ],
+    "16": [
+      "src_slag_dumais_wells_scenes",
+      "src_slag_dumais_wells_scenes_base",
+      "src_slag_dumais_wells_scenes_resc",
+      "src_slag_dumais_wells_scenes_resc_in",
+      "src_slag_dumais_wells_scenes_scenes",
+      "src_slag_dumais_wells_scenes_sh_all",
+      "src_slag_dumais_wells_scenes_sh_close"
+    ],
+    "17": [
+      "src_slag_falme_svg",
+      "src_slag_falme_svg_bolt",
+      "src_slag_falme_svg_buildbattlesvg",
+      "src_slag_falme_svg_buildcampaignsvg",
+      "src_slag_falme_svg_buildunits",
+      "src_slag_falme_svg_groups",
+      "src_slag_falme_svg_ship"
+    ],
+    "18": [
+      "src_slag_dumais_wells_svg",
+      "src_slag_dumais_wells_svg_bolt",
+      "src_slag_dumais_wells_svg_buildbattlesvg",
+      "src_slag_dumais_wells_svg_buildcampaignsvg",
+      "src_slag_dumais_wells_svg_buildunits",
+      "src_slag_dumais_wells_svg_groups"
+    ],
+    "19": [
+      "src_slag_tar_valon_svg",
+      "src_slag_tar_valon_svg_bolt",
+      "src_slag_tar_valon_svg_buildbattlesvg",
+      "src_slag_tar_valon_svg_buildcampaignsvg",
+      "src_slag_tar_valon_svg_buildunits",
+      "src_slag_tar_valon_svg_groups"
+    ],
+    "20": [
+      "src_slag_caemlyn_svg",
+      "src_slag_caemlyn_svg_buildbattlesvg",
+      "src_slag_caemlyn_svg_buildcampaignsvg",
+      "src_slag_caemlyn_svg_buildunits",
+      "src_slag_caemlyn_svg_groups"
+    ],
+    "21": [
+      "src_slag_cairhien_scenes",
+      "src_slag_cairhien_scenes_base",
+      "src_slag_cairhien_scenes_cl_engaged",
+      "src_slag_cairhien_scenes_scenes",
+      "src_slag_cairhien_scenes_sh_all"
+    ],
+    "22": [
+      "src_slag_malden_svg",
+      "src_slag_malden_svg_buildbattlesvg",
+      "src_slag_malden_svg_buildcampaignsvg",
+      "src_slag_malden_svg_buildunits",
+      "src_slag_malden_svg_groups"
+    ],
+    "23": [
+      "src_slag_shining_walls_svg",
+      "src_slag_shining_walls_svg_buildbattlesvg",
+      "src_slag_shining_walls_svg_buildcampaignsvg",
+      "src_slag_shining_walls_svg_buildunits",
+      "src_slag_shining_walls_svg_groups"
+    ],
+    "24": [
+      "src_slag_stone_of_tear_svg",
+      "src_slag_stone_of_tear_svg_buildbattlesvg",
+      "src_slag_stone_of_tear_svg_buildcampaignsvg",
+      "src_slag_stone_of_tear_svg_buildunits",
+      "src_slag_stone_of_tear_svg_groups"
+    ],
+    "25": [
+      "src_slag_caemlyn_scenes",
+      "src_slag_caemlyn_scenes_ar",
+      "src_slag_caemlyn_scenes_gu",
+      "src_slag_caemlyn_scenes_scenes"
+    ],
+    "26": [
+      "src_slag_falme_scenes",
+      "src_slag_falme_scenes_scenes",
+      "src_slag_falme_scenes_sean",
+      "src_slag_falme_scenes_sean_at"
+    ],
+    "27": [
+      "src_slag_shining_walls_scenes",
+      "src_slag_shining_walls_scenes_aiel_at",
+      "src_slag_shining_walls_scenes_ally",
+      "src_slag_shining_walls_scenes_scenes"
+    ],
+    "28": [
+      "src_slag_stone_of_tear_scenes",
+      "src_slag_stone_of_tear_scenes_aiel_in",
+      "src_slag_stone_of_tear_scenes_def",
+      "src_slag_stone_of_tear_scenes_scenes"
+    ],
+    "29": [
+      "src_slag_tar_valon_scenes",
+      "src_slag_tar_valon_scenes_scenes",
+      "src_slag_tar_valon_scenes_tk_at",
+      "src_slag_tar_valon_scenes_tk_in"
+    ],
+    "30": [
+      "src_slag_malden_scenes",
+      "src_slag_malden_scenes_perr",
+      "src_slag_malden_scenes_scenes"
+    ]
+  },
+  "cohesion": {
+    "0": 0.07397959183673469,
+    "1": 0.06290471785383904,
+    "2": 0.07142857142857142,
+    "3": 0.1380952380952381,
+    "4": 0.20476190476190476,
+    "5": 0.19230769230769232,
+    "6": 0.4166666666666667,
+    "7": 0.4444444444444444,
+    "8": 0.32142857142857145,
+    "9": 0.4642857142857143,
+    "10": 0.4642857142857143,
+    "11": 0.42857142857142855,
+    "12": 0.4642857142857143,
+    "13": 0.39285714285714285,
+    "14": 0.38095238095238093,
+    "15": 0.47619047619047616,
+    "16": 0.2857142857142857,
+    "17": 0.38095238095238093,
+    "18": 0.3333333333333333,
+    "19": 0.3333333333333333,
+    "20": 0.4,
+    "21": 0.4,
+    "22": 0.4,
+    "23": 0.4,
+    "24": 0.4,
+    "25": 0.5,
+    "26": 0.5,
+    "27": 0.5,
+    "28": 0.5,
+    "29": 0.5,
+    "30": 0.6666666666666666
+  },
+  "gods": [
+    {
+      "id": "scripts_render_chunks_render_chunk",
+      "label": "render_chunk()",
+      "degree": 15
+    },
+    {
+      "id": "scripts_render_chunks_render_chunk_canopy",
+      "label": "canopy()",
+      "degree": 8
+    },
+    {
+      "id": "scripts_render_painted_make_peak",
+      "label": "make_peak()",
+      "degree": 6
+    },
+    {
+      "id": "scripts_route_via_route",
+      "label": "route()",
+      "degree": 6
+    },
+    {
+      "id": "scripts_render_chunks_blur",
+      "label": "blur()",
+      "degree": 6
+    },
+    {
+      "id": "scripts_route_via_grids",
+      "label": "grids()",
+      "degree": 5
+    },
+    {
+      "id": "scripts_route_via_pull",
+      "label": "pull()",
+      "degree": 5
+    },
+    {
+      "id": "scripts_data_tools_granskning_3_resor_find",
+      "label": "find()",
+      "degree": 5
+    },
+    {
+      "id": "scripts_data_tools_granskning_3_resor_st",
+      "label": "st()",
+      "degree": 5
+    },
+    {
+      "id": "scripts_render_chunks_h32",
+      "label": "h32()",
+      "degree": 5
+    }
+  ],
+  "surprises": [],
+  "questions": [
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.07397959183673469 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.06290471785383904 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 2` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 3` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.1380952380952381 - nodes in this community are weakly interconnected."
+    }
+  ]
+}
