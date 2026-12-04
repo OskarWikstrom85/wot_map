@@ -2,7 +2,10 @@
 
 En personlig, interaktiv karta över Wheel of Time-böckerna: zoombar karta i två lager (original och målad), klickbara nationer, ett karaktärsbibliotek, ett slagbibliotek och animerade slag i Rome: Total War-stil.
 
-Publicerad som Claude-artefakt (privat): https://claude.ai/artifact/UGm89igRE3woNnDP7DEdSi
+Huvudsida: https://oskarwikstrom85.github.io/wot_map/ (GitHub Pages, publiceras vid push till `main`).
+Tidigare Claude-artefakt (privat): https://claude.ai/artifact/UGm89igRE3woNnDP7DEdSi
+
+Arbetsregler och beslut för Claude Code står i `CLAUDE.md`.
 
 Delade slagsidor:
 - Slaget om Two Rivers: https://claude.ai/artifact/4dw4Ny1XEZcmQWZMNWGeTw
